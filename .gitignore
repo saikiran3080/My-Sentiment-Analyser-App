@@ -1,0 +1,56 @@
+#Backend
+
+/Sentiment-Analyser-Project-Backend/.idea
+/Sentiment-Analyser-Project-Backend/.project
+/Sentiment-Analyser-Project-Backend/.classpath
+/Sentiment-Analyser-Project-Backend/sentiment-analyzer/target
+/Sentiment-Analyser-Project-Backend/sentiment-analyzer/.idea
+/Sentiment-Analyser-Project-Backend/sentiment-analyzer/src/main/resources/application.properties
+
+
+#Frontend
+/Sentiment-Analyser-Project-Frontend/sentiment-analyser-fe/node_modules
+/Sentiment-Analyser-Project-Frontend/sentiment-analyser-fe/.pnp/
+/Sentiment-Analyser-Project-Frontend/sentiment-analyser-fe/.pnp.js
+
+# testing
+/Sentiment-Analyser-Project-Frontend/sentiment-analyser-fe/coverage/
+
+# production build
+/Sentiment-Analyser-Project-Frontend/sentiment-analyser-fe/build/
+/Sentiment-Analyser-Project-Frontend/sentiment-analyser-fe/dist/
+
+# misc
+/Sentiment-Analyser-Project-Frontend/sentiment-analyser-fe/.DS_Store
+/Sentiment-Analyser-Project-Frontend/sentiment-analyser-fe/.env
+/Sentiment-Analyser-Project-Frontend/sentiment-analyser-fe/.env.local
+/Sentiment-Analyser-Project-Frontend/sentiment-analyser-fe/.env.development.local
+/Sentiment-Analyser-Project-Frontend/sentiment-analyser-fe/.env.test.local
+/Sentiment-Analyser-Project-Frontend/sentiment-analyser-fe/.env.production.local
+
+# log files
+/Sentiment-Analyser-Project-Frontend/sentiment-analyser-fe/npm-debug.log*
+/Sentiment-Analyser-Project-Frontend/sentiment-analyser-fe/yarn-debug.log*
+/Sentiment-Analyser-Project-Frontend/sentiment-analyser-fe/yarn-error.log*
+/Sentiment-Analyser-Project-Frontend/sentiment-analyser-fe/pnpm-debug.log*
+
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Node Tools
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+###############
+# Java / Compiled Files
+###############
+
+*.class
+*.jar
+*.war
+*.ear
+*.iml
